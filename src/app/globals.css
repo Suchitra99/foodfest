@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 140 20% 98%;
+    --foreground: 160 25% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 160 25% 11%;
+    --primary: 158 84% 29%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 145 22% 93%;
+    --secondary-foreground: 160 25% 15%;
+    --muted: 145 16% 94%;
+    --muted-foreground: 160 10% 42%;
+    --accent: 43 96% 92%;
+    --accent-foreground: 32 90% 24%;
+    --destructive: 0 74% 48%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 145 16% 87%;
+    --input: 145 16% 84%;
+    --ring: 158 84% 29%;
+    --radius: 0.75rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
+
+/* Fix Leaflet container stacking inside sticky headers/modals */
+.leaflet-container {
+  font-family: inherit;
+  z-index: 10;
+}
